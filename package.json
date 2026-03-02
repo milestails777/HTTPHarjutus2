@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "eslint": "^10.0.2"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "express": "^5.2.1"
+  }
+}
