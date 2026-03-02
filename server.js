@@ -22,14 +22,14 @@ function loadCSV() {
                 id: values[0]?.replace(/"/g, '') || '',
                 name: values[1]?.replace(/"/g, '') || '',
                 amount: values[2]?.replace(/"/g, '') || '0',
-                other1: values[3]?.replace(/"/g, '') || '0',
-                other2: values[4]?.replace(/"/g, '') || '0',
-                other3: values[5]?.replace(/"/g, '') || '0',
-                other4: values[6]?.replace(/"/g, '') || '0',
-                others: values[7]?.replace(/"/g, '') || '0',
-                other6: values[8]?.replace(/"/g, '') || '0',
-                price: values[9]?.replace(/"/g, '').replace(',', '.') || '0',
-                supplier: values[10]?.replace(/"/g, '') || ''
+                warehouse1: values[3]?.replace(/"/g, '') || '0',
+                warehouse2: values[4]?.replace(/"/g, '') || '0',
+                warehouse3: values[5]?.replace(/"/g, '') || '0',
+                warehouse4: values[6]?.replace(/"/g, '') || '0',
+                warehouses: values[7]?.replace(/"/g, '') || '0',
+                price_without_vat: values[8]?.replace(/"/g, '') || '0',
+                type: values[9]?.replace(/"/g, '').replace(',', '.') || '0',
+                price_with_vat: values[10]?.replace(/"/g, '') || ''
             };
 
             spareParts.push(part);
